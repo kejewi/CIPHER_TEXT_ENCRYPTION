@@ -1,2 +1,1 @@
-It is fun chatting with you.
-:mask:
+It’s lovely to meet you.
