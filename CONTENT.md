@@ -1,3 +1,1 @@
-2018-04-03
-I’ve enjoyed meeting you!
-fonet
+Pleased to make your acquaintance.
