@@ -1,1 +1,1 @@
-f5y
+slack-jira-query
