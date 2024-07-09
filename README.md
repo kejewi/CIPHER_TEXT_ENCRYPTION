@@ -1,1 +1,1 @@
-Bfvnwmzo
+dmenu-launch
