@@ -1,2 +1,1 @@
-fgLIjHD
-:right_anger_bubble:
+hyLyJ1zSDN
