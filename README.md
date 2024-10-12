@@ -1,1 +1,1 @@
-Pleased to make your acquaintance.
+It’s been a pleasure meeting you.
