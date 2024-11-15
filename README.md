@@ -1,2 +1,1 @@
-2023-12-12
-:thought_balloon:
+I’m looking forward to working with you.
