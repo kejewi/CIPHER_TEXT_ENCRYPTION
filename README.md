@@ -1,2 +1,1 @@
-sZC
-I can’t wait to catch up with you again.
+It’s very nice to meet you.
