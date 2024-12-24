@@ -1,1 +1,1 @@
-tQR
+gnome-MINEZ
