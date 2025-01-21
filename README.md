@@ -1,3 +1,1 @@
-Node.js-
-I’m looking forward to working with you.
-I had a great time!
+2020-06-24
