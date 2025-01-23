@@ -1,1 +1,1 @@
-3AE
+carta_bianca
