@@ -1,2 +1,1 @@
-It was nice to have met you.
-radio-MAPPING
+It was nice meeting you.
