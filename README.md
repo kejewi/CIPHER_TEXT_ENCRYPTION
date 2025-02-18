@@ -1,2 +1,1 @@
-It was nice meeting you.
-:confused:
+Glad to meet you!
