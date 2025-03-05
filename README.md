@@ -1,2 +1,1 @@
-8w5I2NXPvv
-aws-training
+DrEby0N42Ao
