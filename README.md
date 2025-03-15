@@ -1,2 +1,1 @@
-django--girls
-:nerd_face:
+It was nice talking to you.
