@@ -1,2 +1,1 @@
-example-log4j2-appender
-fuzzy-octo-potato
+Have a nice day!
