@@ -1,2 +1,1 @@
-It was nice talking to you!
-:kiss:
+It is fun talking to you!
