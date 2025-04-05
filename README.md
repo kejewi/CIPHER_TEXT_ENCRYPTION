@@ -1,5 +1,1 @@
-Cj26
-Copy_deck_code
-financialdataanalytics
-verifikasikucoin
-:revolving_hearts:
+It was nice to have met you!
