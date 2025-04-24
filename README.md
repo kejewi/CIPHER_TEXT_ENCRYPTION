@@ -1,3 +1,1 @@
-Qk7
-Happy to meet you.
-Great interacting with you.
+It’s great connecting with you.
