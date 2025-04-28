@@ -1,2 +1,1 @@
-80fPafQ
-identitynow-slack-bot
+0SYZNT
