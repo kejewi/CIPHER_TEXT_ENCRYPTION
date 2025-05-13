@@ -1,2 +1,1 @@
-2028-07-07
-It was nice meeting you!
+2019-12-31
