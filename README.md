@@ -1,3 +1,1 @@
-6vsV4S
-:pensive:
-:hankey:
+graphql-todoapp
