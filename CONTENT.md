@@ -1,1 +1,1 @@
-Looking forward to working with you.
+Thank you for your visit!
