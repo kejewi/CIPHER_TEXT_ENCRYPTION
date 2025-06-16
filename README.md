@@ -1,3 +1,1 @@
-9bVrL
-ReactJSRepo
-Good to meet you!
+automation-tesTS-FOR-MEGA-RU
