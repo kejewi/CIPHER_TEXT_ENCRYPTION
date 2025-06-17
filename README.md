@@ -1,2 +1,1 @@
-cocosobfuscator
-:monocle_face:
+L3aTr88GO
