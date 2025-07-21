@@ -1,1 +1,2 @@
 crap-case
+App-Kimirina
