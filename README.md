@@ -1,2 +1,1 @@
-crap-case
-App-Kimirina
+Homework-00-sophia
