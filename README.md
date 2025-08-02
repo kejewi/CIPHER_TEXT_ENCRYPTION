@@ -1,3 +1,1 @@
-Afria
-Login-system-in-java
-Simple-React-Boilerplate
+python-probability-statistics
