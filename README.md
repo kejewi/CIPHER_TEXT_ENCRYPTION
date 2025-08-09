@@ -1,3 +1,1 @@
-ea9
-:hot_face:
-Characters
+It is fun chatting with you!
