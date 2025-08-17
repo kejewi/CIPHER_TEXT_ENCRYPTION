@@ -1,3 +1,1 @@
-nmap_looper
-:kissing_cat:
-:grimacing:
+6vt
