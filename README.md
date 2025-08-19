@@ -1,1 +1,1 @@
-ScalaDemon3
+onemap-demo
