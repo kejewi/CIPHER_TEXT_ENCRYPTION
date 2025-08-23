@@ -1,2 +1,1 @@
--book_store-oAuth-
-Pleased to meet you.
+Great interacting with you.
