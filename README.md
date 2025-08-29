@@ -1,1 +1,1 @@
-snakejs
+Dimmer-React
