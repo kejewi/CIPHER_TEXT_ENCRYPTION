@@ -1,1 +1,1 @@
-:shit:
+project-name
