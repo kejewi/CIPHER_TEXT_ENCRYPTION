@@ -1,3 +1,1 @@
-kfIFAa
-nuxt-vuetify-typescript-nuxt-vuetify-typescript
-:japanese_ogre:
+It’s a pleasure to meet you.
