@@ -1,1 +1,1 @@
-pHP-GET-PARAMs
+Have a nice day!
