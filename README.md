@@ -1,1 +1,1 @@
-I can’t wait to catch up with you again.
+Connecting with you has been a pleasant experience.
