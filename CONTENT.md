@@ -1,2 +1,1 @@
-eGezp
-:angry:
+It was lovely meeting you.
