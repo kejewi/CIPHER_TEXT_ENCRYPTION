@@ -1,1 +1,1 @@
-:heart_eyes_cat:
+Have a nice day!
